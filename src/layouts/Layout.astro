@@ -39,12 +39,24 @@ const { title, description = "Přehled kandidátů do Senátu ČR 2026" } =
   </body><main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
     <slot />
   </main>
-  <footer class="mt-12" style="border-top: 3px solid #fa1a5b;">
-    <div
-      class="max-w-5xl mx-auto px-4 py-4 text-sm text-center"
-      style="color: #2a2b66;"
-    >
-      Data: Český statistický úřad · Volby do Senátu Parlamentu ČR 2026
+  <footer
+    class="mt-12 text-center text-sm text-gray-900 pb-12"
+    style="border-top: 3px solid #fa1a5b;"
+  >
+    <div class="max-w-5xl mx-auto px-4 py-4">
+      Zadavatel / zpracovatel Milion Chvilek z. s., registrační číslo
+      1-2026-SE-001
+    </div>
+    <div class="max-w-5xl mx-auto px-4 py-4">
+      Milion Chvilek, z. s. se sídlem Husinecká 808/5, Žižkov, 130 00 Praha 3,
+      IČ: 06760538. Spolek je zapsaný ve Spolkovém rejstříku vedeném Městským
+      soudem v Praze, oddíl L, vložka 69778.
+    </div>
+    <div>
+      Transparentní volební účet pro volby do Senátu 2026: <a
+        href="https://www.csob.cz/firmy/bezne-ucty/transparentni-ucty/ucet?account=375875532"
+        target="_blank">375875532/0300</a
+      >
     </div>
   </footer>
 </html>
