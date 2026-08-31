@@ -1,13 +1,14 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
-import { formatCzechName, getPartyLogoFiles } from "../../lib/data";
+import { formatCzechName } from "../../lib/data";
 import {
   getCandidateFormUrl,
+  getDeclarationUrl,
   getHomepageUrl,
   getHostLabel,
   getInstagramUrl,
-  getPartyLogoUrl,
+  getWarningIconUrl,
 } from "../../lib/links";
 
 export async function getStaticPaths() {
@@ -64,35 +65,30 @@ const { district } = Astro.props;
       district.candidates.map((c) => {
         const declarationLabel =
           c.data.gender === "f" ? "Podepsala deklaraci" : "Podepsal deklaraci";
-        const partyLogos = getPartyLogoFiles(c.data.electoralParty);
         const hasLinks =
           c.data.facebook ||
           c.data.instagram ||
           c.data.hlidacStatuUrl ||
           c.data.web ||
-          c.data.signedDeclaration;
+          (c.data.media?.length ?? 0) > 0;
         return (
           <div class="block rounded-lg px-4 py-3 border-1 border-blue-900">
-            <div class="flex items-start gap-4">
+            {/* Stacked on narrow screens: the declaration button, warning
+                triangle and join button together overflow 390px in one row. */}
+            <div class="flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
               <div class="min-w-0 flex-1">
                 <div class="flex items-center gap-2 flex-wrap">
                   <span class="font-semibold text-gray-900">
                     {formatCzechName(c.data.name)}
                   </span>
-                  {partyLogos.length > 0 ? (
-                    partyLogos.map((logo) => (
-                      <img
-                        src={getPartyLogoUrl(logo)}
-                        alt={logo.replace(".svg", "")}
-                        class="h-5 w-auto"
-                      />
-                    ))
-                  ) : (
-                    <span class="text-sm text-gray-500">{c.data.electoralParty}</span>
-                  )}
+                  <span class="text-sm text-gray-500">
+                    {c.data.electoralParty}
+                  </span>
                 </div>
                 {c.data.occupation && (
-                  <div class="mt-1 text-sm text-gray-500">{c.data.occupation}</div>
+                  <div class="mt-1 text-sm text-gray-500">
+                    {c.data.occupation}
+                  </div>
                 )}
                 {hasLinks && (
                   <div class="mt-2 flex items-center gap-x-4 gap-y-1 flex-wrap text-sm">
@@ -156,40 +152,74 @@ const { district } = Astro.props;
                         {getHostLabel(c.data.web)}
                       </a>
                     )}
-                    {c.data.signedDeclaration && (
-                      <span
-                        title={declarationLabel}
-                        class="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium"
-                        style="background-color: #2a2b6614; color: #2a2b66;"
+                    {c.data.media?.map((url, i) => (
+                      <a
+                        href={url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title={getHostLabel(url)}
+                        class="rounded-md border px-2 py-0.5 text-xs font-medium transition-colors hover:bg-blue-50"
+                        style="border-color: #9394D2; color: #2a2b66;"
                       >
-                        <svg
-                          viewBox="0 0 20 20"
-                          fill="currentColor"
-                          class="h-3.5 w-3.5"
-                          aria-hidden="true"
-                        >
-                          <path
-                            fill-rule="evenodd"
-                            d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.42 0l-3.5-3.5a1 1 0 011.42-1.42l2.79 2.79 6.79-6.79a1 1 0 011.42 0z"
-                            clip-rule="evenodd"
-                          />
-                        </svg>
-                        {declarationLabel}
-                      </span>
-                    )}
+                        Média {i + 1}
+                      </a>
+                    ))}
                   </div>
                 )}
               </div>
-              {c.data.supported && (
-                <a
-                  href={getCandidateFormUrl(formatCzechName(c.data.name))}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="ml-auto self-center shrink-0 rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
-                  style="background-color: #fa1a5b;"
-                >
-                  Zapojit se do kampaně
-                </a>
+              {(c.data.signedDeclaration || c.data.showWarning || c.data.supported) && (
+                <div class="flex flex-wrap items-center gap-2 sm:ml-auto sm:self-center sm:shrink-0">
+                  {c.data.signedDeclaration && (
+                    <a
+                      href={getDeclarationUrl()}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-medium transition-colors hover:bg-green-100"
+                      style="background-color: #17864a14; border-color: #17864a4d; color: #17864a;"
+                    >
+                      <svg
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                        class="h-3.5 w-3.5"
+                        aria-hidden="true"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.42 0l-3.5-3.5a1 1 0 011.42-1.42l2.79 2.79 6.79-6.79a1 1 0 011.42 0z"
+                          clip-rule="evenodd"
+                        />
+                      </svg>
+                      {declarationLabel}
+                    </a>
+                  )}
+                  {c.data.showWarning && (
+                    <button
+                      type="button"
+                      class="js-warning shrink-0 cursor-pointer rounded transition-opacity hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2"
+                      style="outline-color: #2a2b66;"
+                      aria-haspopup="dialog"
+                      aria-label={`Upozornění ke kandidátovi ${formatCzechName(c.data.name)}`}
+                    >
+                      <img
+                        src={getWarningIconUrl()}
+                        alt=""
+                        class="h-6 w-6"
+                        aria-hidden="true"
+                      />
+                    </button>
+                  )}
+                  {c.data.supported && (
+                    <a
+                      href={getCandidateFormUrl(formatCzechName(c.data.name))}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                      style="background-color: #fa1a5b;"
+                    >
+                      Zapojit se do kampaně
+                    </a>
+                  )}
+                </div>
               )}
             </div>
           </div>
@@ -197,6 +227,29 @@ const { district } = Astro.props;
       })
     }
   </div>
+
+  {/* One shared dialog: every triangle opens the same fixed text. */}
+  <dialog
+    id="warning-dialog"
+    class="m-auto w-[min(28rem,calc(100vw-2rem))] rounded-lg p-0 backdrop:bg-black/40"
+  >
+    <div class="p-5">
+      <h2 class="text-lg font-bold" style="color: #2a2b66;">Upozornění</h2>
+      {/* TODO: replace with the real wording. */}
+      <p class="mt-2 text-sm text-gray-600">
+        Zde bude doplněn text upozornění k tomuto kandidátovi.
+      </p>
+      <div class="mt-5 flex justify-end">
+        <button
+          type="button"
+          class="js-warning-close cursor-pointer rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+          style="background-color: #2a2b66;"
+        >
+          Zavřít
+        </button>
+      </div>
+    </div>
+  </dialog>
 
   <!-- The back button on bottom is only visible on mobile -->
   <nav class="text-sm mb-6 mt-12 sm:hidden">
@@ -206,4 +259,19 @@ const { district } = Astro.props;
       style="color: #2a2b66;">← Přehled obvodů</a
     >
   </nav>
+  <script>
+    const dialog = document.getElementById("warning-dialog") as HTMLDialogElement | null;
+    if (dialog) {
+      for (const btn of document.querySelectorAll(".js-warning")) {
+        btn.addEventListener("click", () => dialog.showModal());
+      }
+      for (const btn of dialog.querySelectorAll(".js-warning-close")) {
+        btn.addEventListener("click", () => dialog.close());
+      }
+      // Clicking the backdrop (i.e. the dialog element itself) closes it too.
+      dialog.addEventListener("click", (e) => {
+        if (e.target === dialog) dialog.close();
+      });
+    }
+  </script>
 </Layout>

@@ -27,8 +27,27 @@ const districtData: Record<string, { href: string; name: string }> =
 ---
 
 <div class="w-full">
-  <div class="w-full rounded overflow-hidden">
-    <Fragment set:html={svg} />
+  {/* The popover is a sibling of the SVG wrapper, not a child: the wrapper
+      clips with overflow-hidden, which swallowed the popover for districts at
+      the top edge of the map. */}
+  <div id="map-wrap" class="relative w-full">
+    <div class="w-full rounded overflow-hidden">
+      <Fragment set:html={svg} />
+    </div>
+    <!-- Hover popover; positioned by the client script, only for the 27 active districts. -->
+    <div
+      id="district-popover"
+      role="tooltip"
+      hidden
+      class="pointer-events-none absolute z-10 flex items-center gap-2 rounded-md px-2.5 py-1.5 text-sm font-semibold text-white shadow-lg"
+      style="background-color: #2a2b66;"
+    >
+      <span
+        id="district-popover-id"
+        class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs shrink-0"
+        style="background-color: #fa1a5b;"></span>
+      <span id="district-popover-name"></span>
+    </div>
   </div>
 
   <!-- Legend -->
@@ -83,17 +102,53 @@ const districtData: Record<string, { href: string; name: string }> =
 </style>
 
 <script define:vars={{ districtData }}>
+  const popover = document.getElementById("district-popover");
+  const popoverId = document.getElementById("district-popover-id");
+  const popoverName = document.getElementById("district-popover-name");
+  // The SVG has 121 paths but only the 27 active districts carry a
+  // data-district-id, so the grey background districts never get a popover.
+  const container = document.getElementById("map-wrap");
+
+  const GAP = 8;
+
+  function showPopover(el, id, name) {
+    if (!popover || !container) return;
+    popoverId.textContent = id;
+    popoverName.textContent = name;
+    // Unhide before measuring — a hidden element has no size.
+    popover.hidden = false;
+
+    // Anchor to the district's own bounding box, in container coordinates: the
+    // SVG scales with the viewport, so none of this can be precomputed.
+    const box = el.getBoundingClientRect();
+    const bounds = container.getBoundingClientRect();
+    const width = popover.offsetWidth;
+    const height = popover.offsetHeight;
+
+    // Sit above the district, or below it when there is no room — districts at
+    // the top edge of the map (Děčín, Česká Lípa) have none.
+    const above = box.top - bounds.top - GAP - height;
+    popover.style.top = `${above >= 0 ? above : box.bottom - bounds.top + GAP}px`;
+
+    // Keep the popover inside the map, so edge districts do not push it out.
+    const centred = box.left + box.width / 2 - bounds.left - width / 2;
+    const maxLeft = Math.max(0, bounds.width - width);
+    popover.style.left = `${Math.min(Math.max(centred, 0), maxLeft)}px`;
+  }
+
+  function hidePopover() {
+    if (popover) popover.hidden = true;
+  }
+
   document.querySelectorAll("[data-district-id]").forEach((el) => {
-    const district = districtData[el.dataset.districtId];
+    const id = el.dataset.districtId;
+    const district = districtData[id];
     if (!district) return;
 
     setTimeout(() => el.classList.add("s-active"), Math.random() * 1000);
 
     el.dataset.href = district.href;
-    el.setAttribute(
-      "aria-label",
-      `Obvod ${el.dataset.districtId} – ${district.name}`,
-    );
+    el.setAttribute("aria-label", `Obvod ${id} – ${district.name}`);
     el.setAttribute("tabindex", "0");
     el.setAttribute("role", "link");
 
@@ -103,5 +158,11 @@ const districtData: Record<string, { href: string; name: string }> =
     el.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") location.href = district.href;
     });
+
+    el.addEventListener("mouseenter", () => showPopover(el, id, district.name));
+    el.addEventListener("mouseleave", hidePopover);
+    // Keyboard users get the same hint when the district takes focus.
+    el.addEventListener("focus", () => showPopover(el, id, district.name));
+    el.addEventListener("blur", hidePopover);
   });
 </script>

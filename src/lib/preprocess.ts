@@ -14,7 +14,7 @@ export interface Candidate {
   candidateNumber: number;
   /** "Surname Firstname Titles" — always pass through formatCzechName() to display. */
   name: string;
-  /** Nominating party ("Nominace") — drives the party logo. */
+  /** Nominating party ("Nominace"), shown as plain text. */
   electoralParty: string;
   occupation: string;
   /** Guessed from the name: "m" male, "f" female (drives Czech word endings). */
@@ -29,6 +29,10 @@ export interface Candidate {
   facebook?: string;
   instagram?: string;
   web?: string;
+  /** Press/media links ("Média 1", "Média 2"), in column order. */
+  media?: string[];
+  /** Flags the candidate with a warning triangle on the district page. */
+  showWarning?: boolean;
 }
 
 /** Working draft filled column-by-column before a Candidate is finalized. */
@@ -47,6 +51,9 @@ interface RowDraft {
   facebook?: string;
   instagram?: string;
   web?: string;
+  media1?: string;
+  media2?: string;
+  showWarning?: boolean;
 }
 
 /** Strip BOM, zero-width spaces and surrounding whitespace from a CSV cell. */
@@ -72,9 +79,13 @@ function cleanSentinel(s: string): string {
   return v === "0" ? "" : v;
 }
 
-/** Return the cell only if it is an http(s) URL, else "". */
+/**
+ * Return the cell only if it is an http(s) URL, else "". Undoes the HTML
+ * escaping the export applies inside query strings ("&amp;" → "&"), which
+ * would otherwise break the link.
+ */
 function asUrl(s: string): string {
-  const v = cleanSentinel(s);
+  const v = cleanSentinel(s).replace(/&amp;/g, "&");
   return /^https?:\/\//i.test(v) ? v : "";
 }
 
@@ -137,8 +148,9 @@ export function guessGender(rawName: string): "m" | "f" {
  * Per-column importers. Each entry names the CSV column header it reads and
  * writes the parsed value into the row draft. Columns are matched by header
  * name (case-insensitive, whitespace-collapsed), NOT by position — so a
- * reordered CSV still imports correctly, and unlisted columns (Média, Kontakt)
- * are simply ignored. When the real CSV renames a column, update the header
+ * reordered CSV still imports correctly, and unlisted columns (Kontakt) are
+ * simply ignored. A listed column that is absent from the export (Varování) is
+ * simply never applied. When the real CSV renames a column, update the header
  * string here (and nothing else).
  */
 const COLUMNS: { header: string; apply: (d: RowDraft, raw: string) => void }[] = [
@@ -155,6 +167,11 @@ const COLUMNS: { header: string; apply: (d: RowDraft, raw: string) => void }[] =
   { header: "FB", apply: (d, v) => (d.facebook = asUrl(v) || undefined) },
   { header: "Insta", apply: (d, v) => (d.instagram = asHandle(v) || undefined) },
   { header: "Web", apply: (d, v) => (d.web = asUrl(v) || undefined) },
+  { header: "Média 1", apply: (d, v) => (d.media1 = asUrl(v) || undefined) },
+  { header: "Média 2", apply: (d, v) => (d.media2 = asUrl(v) || undefined) },
+  // Not in the export yet — the column is read as soon as it is added, and the
+  // demo values hand-set in data/candidates.json are what render until then.
+  { header: "Varování", apply: (d, v) => (d.showWarning = parseBool(v) || undefined) },
   {
     header: "Podepsána Deklarace?",
     apply: (d, v) => (d.signedDeclaration = parseBool(v) || undefined),
@@ -271,6 +288,9 @@ export function parseCandidatesCsv(csv: string): Candidate[] {
     if (draft.facebook) c.facebook = draft.facebook;
     if (draft.instagram) c.instagram = draft.instagram;
     if (draft.web) c.web = draft.web;
+    const media = [draft.media1, draft.media2].filter((m): m is string => !!m);
+    if (media.length > 0) c.media = media;
+    if (draft.showWarning) c.showWarning = true;
 
     candidates.push(c);
   }

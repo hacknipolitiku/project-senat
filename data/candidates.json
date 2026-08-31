@@ -10,7 +10,11 @@
     "supported": true,
     "birthYear": 1977,
     "facebook": "https://www.facebook.com/stepanka.dostalova.501/",
-    "web": "https://vokk.cz/clenove/mgr-stepanka-cerna-mba/"
+    "web": "https://vokk.cz/clenove/mgr-stepanka-cerna-mba/",
+    "media": [
+      "https://vary.rozhlas.cz/titul-reditelka-budoucnosti-miri-do-chebu-ziskala-ho-stepanka-cerna-9568680",
+      "https://vary.rozhlas.cz/deti-se-uz-v-prvni-tride-uci-nemcinu-zakladni-skola-v-chebu-ozivila-tradici-9254912"
+    ]
   },
   {
     "id": "3-2",
@@ -21,7 +25,10 @@
     "occupation": "bývalý reportér ČT/NOVA",
     "gender": "m",
     "supported": false,
-    "birthYear": 1979
+    "birthYear": 1979,
+    "media": [
+      "https://www.idnes.cz/karlovy-vary/zpravy/volby-2026-vladimir-keblusek-nase-cesko-kuba-senat-kandidat.A260630_948648_vary-zpravy_jzk"
+    ]
   },
   {
     "id": "3-3",
@@ -38,7 +45,12 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/miroslav-plevny",
     "facebook": "https://www.facebook.com/profile.php?id=100008195647052",
     "instagram": "senator_plevny",
-    "web": "https://www.plevny.cz/"
+    "web": "https://www.plevny.cz/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/stavebni-novela-neni-pripravena-kritizuje-plevny-mrackova-vildumetzova_2607232300_elev",
+      "https://www.youtube.com/watch?v=LKEAWVJ_gSA"
+    ],
+    "showWarning": true
   },
   {
     "id": "3-4",
@@ -65,7 +77,12 @@
     "signedDeclaration": true,
     "facebook": "https://www.facebook.com/iva.hlustikova",
     "instagram": "ivahlustikova",
-    "web": "https://lide.pirati.cz/profil/4157/"
+    "web": "https://lide.pirati.cz/profil/4157/",
+    "media": [
+      "https://www.metro.cz/kraje/ustecky-kraj/ukrajina-valka-vyroci-vlajka-opozice-radnice.A260225_110218_metro-usti-zpravy_air#utm_source=rss&utm_medium=feed&utm_campaign=metroh&utm_content=main",
+      "https://www.facebook.com/watch/?v=1726598121989122"
+    ],
+    "showWarning": true
   },
   {
     "id": "6-2",
@@ -92,7 +109,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/leo-steiner",
     "facebook": "https://www.facebook.com/leo.steiner.39",
     "instagram": "leo.steiner.do.senatu",
-    "web": "https://leosteiner.cz/"
+    "web": "https://leosteiner.cz/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/rozkryl-rop-severozapad-zastavil-dotace-agrofertu-ted-chce-steiner-vyzvat_2607221228_jgr",
+      "https://ct24.ceskatelevize.cz/video/leo-steiner-ve-studiu-ct24-157294"
+    ]
   },
   {
     "id": "6-4",
@@ -108,7 +129,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/ivo-tresl",
     "facebook": "https://www.facebook.com/ivo.tresl.3",
     "instagram": "ivotresl",
-    "web": "https://ivotresl.cz/"
+    "web": "https://ivotresl.cz/",
+    "media": [
+      "https://rakovnicky.denik.cz/zpravy-region/ivo-tresl-z-chirurgie-jsem-mel-respekt-dnes-jsem-rad-ze-me-sem-osud-privedl-2025/",
+      "https://noviny-zblizka.cz/louny/ivo-tresl-ma-za-sebou-pet-let-v-senatu-stale-pracuje-i-jako-lekar-chut-i-energii-porad-mam-rika/"
+    ]
   },
   {
     "id": "9-1",
@@ -124,7 +149,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/lumir-aschenbrenner",
     "facebook": "https://www.facebook.com/lumir.asch",
     "instagram": "lumiraschenbrenner",
-    "web": "https://www.lasch.cz/lumir-aschenbrenner/"
+    "web": "https://www.lasch.cz/lumir-aschenbrenner/",
+    "media": [
+      "https://www.pametnaroda.cz/cs/aschenbrenner-lumir-1960",
+      "https://www.idnes.cz/plzen/zpravy/plzen-lumir-aschenbrenner-starosta-konci-ods-slovany-dlouholety-senator.A260324_896635_vary-zpravy_vb"
+    ]
   },
   {
     "id": "9-2",
@@ -139,7 +168,11 @@
     "signedDeclaration": true,
     "facebook": "https://www.facebook.com/bohumir.jansky",
     "instagram": "bohumirjansky",
-    "web": "https://cs.wikipedia.org/wiki/Bohum%C3%ADr_Jansk%C3%BD"
+    "web": "https://cs.wikipedia.org/wiki/Bohum%C3%ADr_Jansk%C3%BD",
+    "media": [
+      "https://www.pribehynasichsousedu.cz/praha-7/praha-7-a-lysolaje-2023-2024/jansky-bohumir/",
+      "https://www.radiouniversum.cz/jansky-bohumir-1d-clovek-ovlivnuje-klima-asi-z-dvaceti-procent/"
+    ]
   },
   {
     "id": "9-3",
@@ -165,7 +198,11 @@
     "coalition": "Lidovci",
     "facebook": "https://www.facebook.com/profile.php?id=61589358617683",
     "instagram": "daniela.pouskova",
-    "web": "https://pouskova.cz/"
+    "web": "https://pouskova.cz/",
+    "media": [
+      "https://www.idnes.cz/plzen/zpravy/daniela-pouskova-primarka-nemocnice-u-svateho-jiri-deti-pohotovost.A241120_210653_plzen-zpravy_laci",
+      "https://www.qap.cz/zpravy/clanek/lekarka-daniela-pouskova-tricet-let-pomaha-detem-ted-chce-pomahat-v-senatu-139224/"
+    ]
   },
   {
     "id": "9-5",
@@ -179,7 +216,11 @@
     "birthYear": 1975,
     "coalition": "STAN",
     "facebook": "https://www.facebook.com/karel.rehka",
-    "instagram": "karel_rehka"
+    "instagram": "karel_rehka",
+    "media": [
+      "https://ekonomickydenik.cz/uniformy-do-politiky-rehka-kandidatka-senat/",
+      "https://www.irozhlas.cz/zpravy-domov/prokazal-chladnokrevnost-a-vudci-schopnosti-francie-udelila-rehkovi-narodni-rad_2605071748_adn"
+    ]
   },
   {
     "id": "9-6",
@@ -216,7 +257,11 @@
     "coalition": "STAN",
     "facebook": "https://www.facebook.com/jana.hrdinova.90",
     "instagram": "janahrdinova",
-    "web": "https://www.kdu.cz/aktualne/ruzne/kdyz-se-ti-neco-nelibi-tak-to-zmen"
+    "web": "https://www.kdu.cz/aktualne/ruzne/kdyz-se-ti-neco-nelibi-tak-to-zmen",
+    "media": [
+      "https://www.irozhlas.cz/kultura/vytvarne-umeni/kroje-pro-tradicni-slavnosti-i-pro-miss-umeni-krejcove-jany-hrdinove-ze-sudomere_2604060708_dci",
+      "https://www.idnes.cz/ekonomika/domaci/jana-hrdinova-svadlena-jihocesky-kroj-statek-deti.A250501_141605_ona-vztahy_vals#utm_source=rss&utm_medium=feed&utm_campaign=ekonomikah&utm_content=main"
+    ]
   },
   {
     "id": "12-3",
@@ -241,7 +286,11 @@
     "birthYear": 1974,
     "facebook": "https://www.facebook.com/jarda.chalupsky",
     "instagram": "jardachalupsky",
-    "web": "https://www.srdcemrozumem.cz/blog/tag/senat/"
+    "web": "https://www.srdcemrozumem.cz/blog/tag/senat/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/senator-chalupsky-chce-do-senatu-radeji-jako-nezavisly-svobodni-se-spojuji-s-spd_2601160700_jgr?utm_source=programydovoleb.cz",
+      "https://jindrichohradecky.denik.cz/zpravy-region/sazeni-stromku-skoly-region-senator-jaroslav-chalupsky-jindrichuv-hradec/"
+    ]
   },
   {
     "id": "15-2",
@@ -277,7 +326,11 @@
     "birthYear": 1960,
     "coalition": "STO, STAN, TOP09, lidovci",
     "facebook": "https://www.facebook.com/profile.php?id=100006612977940",
-    "web": "https://ladislavmed.cz/"
+    "web": "https://ladislavmed.cz/",
+    "media": [
+      "https://www.ods.cz/region.vysocina/profil/1097-ladislav-med",
+      "https://pr.denik.cz/doporucujeme/slavime-cely-rok-nudit-se-nebudete-rika-starosta-pelhrimova-ladislav-med/"
+    ]
   },
   {
     "id": "15-5",
@@ -314,7 +367,11 @@
     "coalition": "Zelení",
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/simona--luftova",
     "facebook": "https://www.facebook.com/simona.luftova",
-    "instagram": "simona_luftova_zastupitelka"
+    "instagram": "simona_luftova_zastupitelka",
+    "media": [
+      "https://cs.wikipedia.org/wiki/Simona_Luftov%C3%A1",
+      "https://www.pribram.cz/clanek/predstavujeme-simona-luftova-kandiduje-do-senatu/17389/"
+    ]
   },
   {
     "id": "18-3",
@@ -330,7 +387,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/petr-stepanek",
     "facebook": "https://www.facebook.com/stepanek.senator",
     "instagram": "stepanek.senator",
-    "web": "https://petr-stepanek.cz/"
+    "web": "https://petr-stepanek.cz/",
+    "media": [
+      "https://cs.wikipedia.org/wiki/Petr_%C5%A0t%C4%9Bp%C3%A1nek_(politik_STAN)",
+      "https://pribramsky.denik.cz/zpravy-region/petr-stepanek-nejsem-priznivcem-koalic-a-opozic-na-radnicich/"
+    ]
   },
   {
     "id": "21-1",
@@ -356,7 +417,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/vaclav-laska",
     "facebook": "https://www.facebook.com/vaclav.laska",
     "instagram": "vaclavlaska",
-    "web": "https://www.vaclavlaska.cz/"
+    "web": "https://www.vaclavlaska.cz/",
+    "media": [
+      "https://cs.wikipedia.org/w/index.php?title=V%C3%A1clav_L%C3%A1ska_(politik)&utm_source=programydovoleb.cz",
+      "https://www.irozhlas.cz/zpravy-domov/volit-od-sestnacti-vtahneme-je-do-verejne-sfery-navrhuje-laska-feber-berou-vse_2606192257_vsn"
+    ]
   },
   {
     "id": "21-3",
@@ -383,7 +448,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/radko-sablik",
     "facebook": "https://www.facebook.com/sablikdosenatu",
     "instagram": "sablikdosenatu",
-    "web": "https://www.sablikdosenatu.cz/"
+    "web": "https://www.sablikdosenatu.cz/",
+    "media": [
+      "https://zpravy.aktualne.cz/domaci/bezny-clanek-gg-lqx7ohphgw0psdwaesgboa/r~aaa29fc785043f251a76fb9e0456515a/",
+      "https://archiv.hn.cz/c1-67851000-nechava-zaky-misto-skoly-zakladat-start-upy-nyni-oblibeny-reditel-kandiduje-do-senatu-kampan-mu-delaji-studenti"
+    ]
   },
   {
     "id": "21-5",
@@ -398,7 +467,11 @@
     "coalition": "Piráti, LES",
     "facebook": "https://www.facebook.com/zsarapatka/",
     "instagram": "zsarapatka",
-    "web": "https://www.zdeneksarapatka.cz/"
+    "web": "https://www.zdeneksarapatka.cz/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/zeman-se-omluvil-sarapatkovi-za-dehonestujici-vyroky-soucasti-narizeni-soudu-je_2501302230_adn",
+      "https://cs.wikipedia.org/wiki/Zden%C4%9Bk_%C5%A0arapatka"
+    ]
   },
   {
     "id": "24-1",
@@ -438,7 +511,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/dagmar-peckova-2",
     "facebook": "https://www.facebook.com/dagmar.peckova.39",
     "instagram": "dagmar_peckova_official",
-    "web": "https://www.dagmarpeckova.com/"
+    "web": "https://www.dagmarpeckova.com/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/jsem-pravicova-liberalka-pevkyne-peckova-vyzve-za-ods-v-praze-9-v-senatnich_2606121734_jgr",
+      "https://www.prazskypatriot.cz/operni-pevkyne-peckova-zahajila-senatni-kampan-v-praze-9-kandiduje-za-ods-a-top-09/?utm_source=programydovoleb.cz"
+    ]
   },
   {
     "id": "24-4",
@@ -454,7 +531,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/david-smoljak",
     "facebook": "https://www.facebook.com/david.smoljak",
     "instagram": "david_smoljak",
-    "web": "https://www.davidsmoljak.cz/"
+    "web": "https://www.davidsmoljak.cz/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/smoljak-v-zahranici-debatuji-o-zmenach-financovani-verejnopravnich-medii-vsichni_2603260010_lar",
+      "https://cs.wikipedia.org/wiki/David_Smoljak"
+    ]
   },
   {
     "id": "24-5",
@@ -482,7 +563,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/jan-cizinsky",
     "facebook": "https://www.facebook.com/jenda.cizinsky/",
     "instagram": "cizinskyjan",
-    "web": "https://cs.wikipedia.org/wiki/Jan_%C4%8Ci%C5%BEinsk%C3%BD"
+    "web": "https://cs.wikipedia.org/wiki/Jan_%C4%8Ci%C5%BEinsk%C3%BD",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/cizinsky-praha-stredni-skoly-nedostatek-mist_2305250010_pj",
+      "https://www.youtube.com/watch?app=desktop&si=Z8Hs-qEs00LY9_aR&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnFpzoJ1GOX3Z0R8QLBwted78ghwUbW3lLEeqKhdx2T4kFFo8HKSFexu_Fis0_aem_6KcGRR6Y6aJEnatlehdrVQ&v=K0oYJYOLdQQ&feature=youtu.be"
+    ]
   },
   {
     "id": "27-2",
@@ -508,7 +593,11 @@
     "coalition": "ODS, Piráti, TOP09",
     "facebook": "https://www.facebook.com/padevet",
     "instagram": "padevetjiri",
-    "web": "https://cs.wikipedia.org/wiki/Ji%C5%99%C3%AD_Padev%C4%9Bt?utm_source=programydovoleb.cz"
+    "web": "https://cs.wikipedia.org/wiki/Ji%C5%99%C3%AD_Padev%C4%9Bt?utm_source=programydovoleb.cz",
+    "media": [
+      "https://archiv.hn.cz/c1-65958220-vyroci-17-listopadu-je-posledni-svatek-ktery-lide-v-cesku-jeste-opravdu-slavi-rika-historik-jiri-padevet",
+      "https://podcasty.hn.cz/c1-66795420-studoval-geodezii-a-touzil-po-praci-v-antikvariatu-jiri-padevet-o-spisovatelskych-zacatcich-a-ceske-historii"
+    ]
   },
   {
     "id": "27-4",
@@ -519,7 +608,10 @@
     "occupation": "politik, podnikatel",
     "gender": "m",
     "supported": false,
-    "birthYear": 1964
+    "birthYear": 1964,
+    "media": [
+      "https://cs.wikipedia.org/wiki/Vojt%C4%9Bch_Ryvola"
+    ]
   },
   {
     "id": "27-5",
@@ -534,7 +626,11 @@
     "signedDeclaration": true,
     "facebook": "https://www.facebook.com/jan.stern.988",
     "instagram": "jsme.praha",
-    "web": "https://www.jsme.team/nase-teamy/stern-do-senatu/"
+    "web": "https://www.jsme.team/nase-teamy/stern-do-senatu/",
+    "media": [
+      "https://www.idnes.cz/zpravy/domaci/hnuti-ktere-prevzal-wagenknecht-po-hilserovi-zabojuje-i-o-senatni-kreslo.A260619_114751_domaci_kop",
+      "https://cs.wikipedia.org/wiki/Jan_%C5%A0tern_(producent)"
+    ]
   },
   {
     "id": "30-1",
@@ -560,7 +656,11 @@
     "coalition": "lidovci",
     "facebook": "https://www.facebook.com/petrpatak/",
     "instagram": "petrpatak, @reditel_v_akci",
-    "web": "https://www.petrpatak.cz/"
+    "web": "https://www.petrpatak.cz/",
+    "media": [
+      "https://www.mujrozhlas.cz/host-radiozurnalu/stredocesky-zlaty-amos-zamiloval-jsem-se-do-skolni-restaurace-spoustu-veci-musime",
+      "https://strednicechy.rozhlas.cz/petr-patak-je-pedagog-ktereho-si-studenti-vazi-nezlehcuje-nas-nasloucha-nam-a-9591156"
+    ]
   },
   {
     "id": "30-3",
@@ -571,7 +671,10 @@
     "occupation": "molekulární genetička",
     "gender": "f",
     "supported": false,
-    "birthYear": 1974
+    "birthYear": 1974,
+    "media": [
+      "https://www.forum24.cz/nasi-politiku-zachrani-vesmirne-duchovni-sily-sona-pekova-chce-byt-senatorkou?utm_source=programydovoleb.cz"
+    ]
   },
   {
     "id": "30-4",
@@ -599,7 +702,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/adela-sipova",
     "facebook": "https://www.facebook.com/adelasipovasenat",
     "instagram": "adela_sipka",
-    "web": "https://www.adelasipova.cz/"
+    "web": "https://www.adelasipova.cz/",
+    "media": [
+      "https://plus.rozhlas.cz/sipova-kritizuje-novelu-o-lobbingu-verejnost-se-nedovi-kdo-u-koho-lobboval-a-v-9479050",
+      "https://www.heroine.cz/clanky/autor/70000341-adela-sipova"
+    ]
   },
   {
     "id": "33-1",
@@ -626,7 +733,12 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/zbynek-linhart",
     "facebook": "https://www.facebook.com/linhart.krasnalipa/",
     "instagram": "linhartzbynek",
-    "web": "https://www.zbyneklinhart.cz/"
+    "web": "https://www.zbyneklinhart.cz/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/do-zaostavajicich-regionu-jde-jen-zlomek-penez-ministri-o-tom-vedi-ale-neresi_2404201647_elev?_ga=2.73746258.1104566952.1785149220-20333435.1785149220",
+      "https://www.ceskatelevize.cz/porady/10095426857-interview-ct24/220411058041005/"
+    ],
+    "showWarning": true
   },
   {
     "id": "33-3",
@@ -641,7 +753,8 @@
     "signedDeclaration": true,
     "facebook": "https://www.facebook.com/miroslav.stross",
     "instagram": "miroslavstross",
-    "web": "https://miroslav.zeleni.cz/"
+    "web": "https://miroslav.zeleni.cz/",
+    "showWarning": true
   },
   {
     "id": "36-1",
@@ -657,7 +770,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/martin-puta",
     "facebook": "https://www.facebook.com/hejtmanmartinputa",
     "instagram": "hejtmanmartinputa",
-    "web": "https://hejtmandosenatu.cz/\nhttps://martinputa.cz/"
+    "web": "https://hejtmandosenatu.cz/\nhttps://martinputa.cz/",
+    "media": [
+      "https://liberec.rozhlas.cz/hejtman-martin-puta-nechci-kandidovat-kvuli-imunite-9621390",
+      "https://www.irozhlas.cz/zpravy-domov/favorit-nejsem-puta-miri-do-senatu-uspet-chce-i-diky-planu-na-ekonomicke-vyhody_2606261152_jgr?utm_source=programydovoleb.cz"
+    ]
   },
   {
     "id": "36-2",
@@ -682,7 +799,11 @@
     "birthYear": 1960,
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/vit-vomacka",
     "facebook": "https://www.facebook.com/groups/508784389140614/",
-    "web": "https://www.vitvomacka.cz/"
+    "web": "https://www.vitvomacka.cz/",
+    "media": [
+      "https://xtv.cz/x-talk/euro-nebo-koruna-je-mi-zcela-jedno-cim-budu-platit-dovoz-ukrajinskeho-obili-kazi-trh-musi-se-zprisnit-media-lidi-strasi-energie-jsme-zvladli-neni-zase-tak-moc-zle-vit-vomacka",
+      "https://denikn.cz/minuta/1516664/"
+    ]
   },
   {
     "id": "36-4",
@@ -697,7 +818,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/jiri-vosecky",
     "facebook": "https://www.facebook.com/senatorvosecky/",
     "instagram": "jiri_vosecky",
-    "web": "https://www.jirivosecky.cz/"
+    "web": "https://www.jirivosecky.cz/",
+    "media": [
+      "https://www.seznamzpravy.cz/clanek/domaci-politika-senator-jiri-vosecky-se-rozhodl-opustit-hnuti-starostove-pro-liberecky-kraj-303251",
+      "https://liberec.rozhlas.cz/sklari-jsou-srdcari-do-14-dnu-jsme-schopni-obnovit-vyrobu-rika-jiri-vosecky-o-9569843"
+    ]
   },
   {
     "id": "39-1",
@@ -708,7 +833,11 @@
     "occupation": "energetik",
     "gender": "m",
     "supported": false,
-    "birthYear": 1961
+    "birthYear": 1961,
+    "media": [
+      "https://pagenotfound.cz/clanek/energetik-beran-stavi-obcanske-hnuti-zalozene-na-odporu-k-vetrne-energii",
+      "https://www.lidovky.cz/domov/migranti-nebudou-a-bude-prijemne-prazskym-primatorem-za-spd-chce-byt-byvaly-sef-zednaru.A180624_113332_ln_domov_rsa"
+    ]
   },
   {
     "id": "39-2",
@@ -730,7 +859,11 @@
     "gender": "f",
     "supported": false,
     "facebook": "https://www.facebook.com/dita.jarosova",
-    "web": "https://volimlano.cz/uncategorized/senatni-a-komunalni-volby-2026/"
+    "web": "https://volimlano.cz/uncategorized/senatni-a-komunalni-volby-2026/",
+    "media": [
+      "https://cs.wikipedia.org/wiki/Liber%C3%A1ln%C3%AD_aliance_nez%C3%A1visl%C3%BDch_ob%C4%8Dan%C5%AF",
+      "https://blog.idnes.cz/ditajarosova"
+    ]
   },
   {
     "id": "39-4",
@@ -744,7 +877,11 @@
     "birthYear": 1961,
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/jan-sobotka-16",
     "facebook": "https://www.facebook.com/jansobotkavrchlabi",
-    "web": "https://www.jansobotka.cz/"
+    "web": "https://www.jansobotka.cz/",
+    "media": [
+      "https://hradec.rozhlas.cz/senat-ma-byt-protivahou-poslanecke-snemovny-na-podzim-chci-post-obhajit-rika-9594890",
+      "https://www.idnes.cz/hradec-kralove/zpravy/profil-senator-jan-sobotka-vrchlabi.A180119_377312_hradec-zpravy_the"
+    ]
   },
   {
     "id": "42-1",
@@ -770,7 +907,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/michael-kaspar",
     "facebook": "https://www.facebook.com/michael.kaspar.90",
     "instagram": "michael.kaspar",
-    "web": "https://www.kasparmichael.cz/"
+    "web": "https://www.kasparmichael.cz/",
+    "media": [
+      "https://strednicechy.rozhlas.cz/michael-kaspar-hostem-tomase-pancire-kdy-se-docka-kolin-dlouho-pripravovaneho-9596632",
+      "https://kolinsky.denik.cz/zpravy-region/starosta-michael-kaspar-kandiduje-do-senatu-oznameni-zprava/"
+    ]
   },
   {
     "id": "42-3",
@@ -797,7 +938,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/roman-schulz-1",
     "facebook": "https://www.facebook.com/schulz.roman",
     "instagram": "romanschulz_starosta",
-    "web": "https://www.ods.cz/region.stredocesky/profil/9513-roman-schulz?utm_source=programydovoleb.cz"
+    "web": "https://www.ods.cz/region.stredocesky/profil/9513-roman-schulz?utm_source=programydovoleb.cz",
+    "media": [
+      "https://nymbursky.denik.cz/zpravy-region/starosta-podebrady-roman-schulz-kandidatura-senat-kolin/",
+      "https://talk.youradio.cz/porady/radio-patriot/rozhovor-roman-schulz-starosta-mesta-podebrady-15-4-2024"
+    ]
   },
   {
     "id": "42-5",
@@ -823,7 +968,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/zuzana-ceralova-petrofova",
     "facebook": "https://www.facebook.com/ceralovapetrofova",
     "instagram": "susan_petrof",
-    "web": "https://ceralovapetrofova.cz/"
+    "web": "https://ceralovapetrofova.cz/",
+    "media": [
+      "https://vysocina.rozhlas.cz/petrof-prezil-valky-i-znarodneni-dnes-vyrabi-klaviry-za-miliony-a-drevo-bere-z-9624793",
+      "https://hradec.rozhlas.cz/me-velke-prani-je-aby-v-tradici-pokracovala-dal-moje-rodina-rika-prezidentka-9272576"
+    ]
   },
   {
     "id": "45-2",
@@ -840,7 +989,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/martin-dvorak-1",
     "facebook": "https://www.facebook.com/MartinDvorakSTAN/",
     "instagram": "dvorakstan_",
-    "web": "https://www.martindvorak.cz/"
+    "web": "https://www.martindvorak.cz/",
+    "media": [
+      "https://radiozurnal.rozhlas.cz/zabranit-ruskemu-vmesovani-do-ceskych-voleb-do-snemovny-bude-tezke-obava-se-9381914?utm_source=programydovoleb.cz",
+      "https://ct24.ceskatelevize.cz/clanek/domaci/evropu-cekaji-spatne-casy-pokud-se-neprobere-obava-se-exministr-dvorak-369560"
+    ]
   },
   {
     "id": "45-3",
@@ -878,7 +1031,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/monika-nebeska",
     "facebook": "https://www.facebook.com/profile.php?id=61591398405617",
     "instagram": "monikanebeska.cz",
-    "web": "https://monikanebeska.cz/"
+    "web": "https://monikanebeska.cz/",
+    "media": [
+      "https://www.youtube.com/watch?v=Zb0DIUPPO2Y",
+      "https://hradec.rozhlas.cz/citim-se-nebesky-rika-prvni-predsedkyne-predstavenstva-zemedelskeho-druzstva-u-8282244"
+    ]
   },
   {
     "id": "48-1",
@@ -894,7 +1051,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/jan-grulich-6",
     "facebook": "https://www.facebook.com/senatorzhor",
     "instagram": "senatorzhor",
-    "web": "https://grulich.cz/"
+    "web": "https://grulich.cz/",
+    "media": [
+      "https://hradec.rozhlas.cz/senator-grulich-hybridni-valka-nas-ma-postvat-proti-sobe-delame-si-nepratele-ve-9596427",
+      "https://hradec.rozhlas.cz/ucitele-meli-umet-najit-ten-zdravy-pomer-mezi-vedomostmi-a-dovednostmi-rika-9133108"
+    ]
   },
   {
     "id": "48-2",
@@ -909,7 +1070,10 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/lubos-mottl",
     "facebook": "https://www.facebook.com/lubos.mottl.3",
     "instagram": "lubos.mottl",
-    "web": "https://www.ods.cz/profil/1076-lubos-mottl"
+    "web": "https://www.ods.cz/profil/1076-lubos-mottl",
+    "media": [
+      "https://www.irozhlas.cz/zivotni-styl/zdravi/v-rychnove-nad-kneznou-finisuje-stavba-urgentniho-prijmu-zasadne-zvysi-komfort_2509220530_tkp?_ga=2.154530044.511469463.1785235924-1642754141.1785235924"
+    ]
   },
   {
     "id": "48-3",
@@ -936,7 +1100,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/radek-cerny",
     "facebook": "https://www.facebook.com/profile.php?id=61572636123772&",
     "instagram": "radek_cernyzr",
-    "web": "https://www.cernydosenatu.cz/"
+    "web": "https://www.cernydosenatu.cz/",
+    "media": [
+      "https://zdarsky.denik.cz/zpravy-region/znamy-lekar-radek-cerny-jde-do-voleb-na-zdarsku-chce-do-senatu/",
+      "https://www.ods.cz/profil/1472-radek-cerny"
+    ]
   },
   {
     "id": "51-2",
@@ -952,7 +1120,10 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/josef-klement",
     "facebook": "https://www.facebook.com/josef.klement.50",
     "instagram": "senatorjosefklement",
-    "web": "https://josefklement.cz/"
+    "web": "https://josefklement.cz/",
+    "media": [
+      "https://cs.wikipedia.org/wiki/Josef_Klement"
+    ]
   },
   {
     "id": "51-3",
@@ -989,7 +1160,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/bohumila-beranova",
     "facebook": "https://www.facebook.com/bohumilaberanovanezavisla/",
     "instagram": "bohumila_beranova",
-    "web": "https://www.znojmocity.cz/bohumila-beranova/o-3310"
+    "web": "https://www.znojmocity.cz/bohumila-beranova/o-3310",
+    "media": [
+      "https://znojemsky.denik.cz/zpravy-region/zmeny-radnice-vedeni-mesta-znojmo-mistostarostka-beranova/",
+      "https://www.i-rozhovory.cz/mesto-znojmo-rozhodne-zije-bohatym-kulturnim-zivotem-rika-mistostarostka-bohumila-beranova/"
+    ]
   },
   {
     "id": "54-2",
@@ -1033,7 +1208,10 @@
     "birthYear": 1977,
     "facebook": "https://www.facebook.com/jindradosenatu",
     "instagram": "jindradosenatu",
-    "web": "https://jindrichruzicka.cz/"
+    "web": "https://jindrichruzicka.cz/",
+    "media": [
+      "https://www.znojemsko.cz/kdo-chce-do-senatu-prvni-jmena-kandidatu-se-objevuji"
+    ]
   },
   {
     "id": "54-6",
@@ -1049,7 +1227,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/tomas-tretina",
     "facebook": "https://www.facebook.com/starosta.tretina",
     "instagram": "tomastretina",
-    "web": "https://tomastretina.cz/"
+    "web": "https://tomastretina.cz/",
+    "media": [
+      "https://ct24.ceskatelevize.cz/video/starosta-moravskeho-krumlova-tomas-tretina-top-09-o-jednani-s-prahou-122955",
+      "https://www.top09.cz/volby/2026-senat/mgr-tomas-tretina-32954.html"
+    ]
   },
   {
     "id": "57-1",
@@ -1085,7 +1267,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/jan-grolich-1",
     "facebook": "https://www.facebook.com/HejtmanJMK",
     "instagram": "hejtmangrolich",
-    "web": "https://jangrolich.cz/"
+    "web": "https://jangrolich.cz/",
+    "media": [
+      "https://ct24.ceskatelevize.cz/video/interview-ct24-hejtman-jihomoravskeho-kraje-jan-grolich-kdu-csl-230297",
+      "https://www.idnes.cz/zpravy/domaci/petr-pavel-prezident-jan-grolich-predseda-kducsl-prazsky-hrad-schuzka.A260720_132435_domaci_meli"
+    ]
   },
   {
     "id": "57-4",
@@ -1109,7 +1295,11 @@
     "birthYear": 1984,
     "facebook": "https://www.facebook.com/xanthu",
     "instagram": "veronikaholcnerova",
-    "web": "https://www.hnutikruh.cz/volby/kandidatky/veronika-holcnerova"
+    "web": "https://www.hnutikruh.cz/volby/kandidatky/veronika-holcnerova",
+    "media": [
+      "https://www.irozhlas.cz/veda-technologie/priroda/macinka-holcnerova-klimaticti-aktiviste-pro-a-proti_2310242029_cen?_ga=2.206045203.1448051778.1785245735-1569960458.1785245727",
+      "https://ceskepodcasty.cz/podcast/lepsi-vedet/veronika-holcnerova-rozhovor"
+    ]
   },
   {
     "id": "60-2",
@@ -1125,7 +1315,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/zdenek-papousek",
     "facebook": "https://www.facebook.com/zdenalvsenatu",
     "instagram": "zdenal_v_senatu",
-    "web": "https://www.zdenaldosenatu.cz/"
+    "web": "https://www.zdenaldosenatu.cz/",
+    "media": [
+      "https://www.youtube.com/watch?v=gG5NuUrdnsg",
+      "https://www.youtube.com/watch?v=gG5NuUrdnsg"
+    ]
   },
   {
     "id": "60-3",
@@ -1160,7 +1354,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/karel-zitterbart",
     "facebook": "https://www.facebook.com/kareldosenatu/",
     "instagram": "karelzitterbart",
-    "web": "https://www.starostove.cz/persons/karel-zitterbart"
+    "web": "https://www.starostove.cz/persons/karel-zitterbart",
+    "media": [
+      "https://vyskovsky.denik.cz/zpravy-region/hejtman-jan-grolich-jihomoravsky-kraj-senat-volby-2026-vyskov-karel-zitterbart/",
+      "https://www.ceskatelevize.cz/porady/1126672097-otazky-vaclava-moravce/224411030511208/cast/1084117/"
+    ]
   },
   {
     "id": "63-1",
@@ -1186,7 +1384,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/jakub-navarik",
     "facebook": "https://www.facebook.com/jakubnavarik",
     "instagram": "jakubnavarik",
-    "web": "https://www.jakubnavarik.cz/"
+    "web": "https://www.jakubnavarik.cz/",
+    "media": [
+      "https://www.zurnal.upol.cz/nc/zprava/clanek/letosni-vitez-souteze-podnikava-hlava-jakub-navarik-nejradeji-odpociva-aktivne/",
+      "https://cs.wikipedia.org/wiki/Jakub_Nava%C5%99%C3%ADk?utm_source=programydovoleb.cz"
+    ]
   },
   {
     "id": "63-3",
@@ -1197,7 +1399,10 @@
     "occupation": "lékař, záchranář",
     "gender": "m",
     "supported": false,
-    "birthYear": 1966
+    "birthYear": 1966,
+    "media": [
+      "https://www.idnes.cz/zpravy/domaci/obrtel-se-vzdava-vyznamenani-na-protest-proti-nato.A141229_122209_domaci_zt"
+    ]
   },
   {
     "id": "63-4",
@@ -1232,7 +1437,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/michael-kohajda",
     "facebook": "https://www.facebook.com/michaelkohajda",
     "instagram": "michael.kohajda",
-    "web": "https://kohajdadosenatu.cz/"
+    "web": "https://kohajdadosenatu.cz/",
+    "media": [
+      "https://www.zurnal.upol.cz/nc/zprava/clanek/rektor-michael-kohajda-musime-hledat-nove-cesty-abychom-obstali-v-menicim-se-svete/",
+      "https://ct24.ceskatelevize.cz/video/mistopredseda-kdu-csl-michael-kohajda-ke-statnimu-rozpoctu-229464"
+    ]
   },
   {
     "id": "66-3",
@@ -1248,7 +1457,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/marek-ostadal",
     "facebook": "https://www.facebook.com/MOstadal",
     "instagram": "m_ostadal",
-    "web": "https://www.marekostadal.cz/"
+    "web": "https://www.marekostadal.cz/",
+    "media": [
+      "https://olomouc.rozhlas.cz/marek-ostadal-hanacke-patriot-6393684",
+      "https://ct24.ceskatelevize.cz/clanek/domaci/senatorem-za-olomouc-bude-marek-ostadal-ze-stan-44011"
+    ]
   },
   {
     "id": "66-4",
@@ -1274,7 +1487,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/petr-korc-1",
     "facebook": "https://www.facebook.com/petrkorcnasemesto/",
     "instagram": "petr_korc_lidr_naseho_mesta",
-    "web": "https://www.petrkorc.cz/"
+    "web": "https://www.petrkorc.cz/",
+    "media": [
+      "https://ct24.ceskatelevize.cz/clanek/regiony/zastupitele-frydku-mistku-odvolali-primatora-korce-374415",
+      "https://www.facebook.com/reel/865887656037880"
+    ]
   },
   {
     "id": "69-2",
@@ -1287,7 +1504,11 @@
     "supported": false,
     "birthYear": 1964,
     "facebook": "https://www.facebook.com/zdenek.navratil.12",
-    "instagram": "z.navratil"
+    "instagram": "z.navratil",
+    "media": [
+      "https://www.idnes.cz/ostrava/zpravy/rozhovor-zdenek-navratil-hala-basketbal-mirai.A200212_532643_ostrava-zpravy_woj",
+      "https://fm.denik.cz/zpravy-region/rozhovor-zdenek-navratil-o-sportu-politicich-i-vychove-synu/"
+    ]
   },
   {
     "id": "69-3",
@@ -1303,7 +1524,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/helena-pesatova-1",
     "facebook": "https://www.facebook.com/helenapesatova.senatorka",
     "instagram": "senatorka.helena.pesatova",
-    "web": "https://helenapesatova.cz/"
+    "web": "https://helenapesatova.cz/",
+    "media": [
+      "https://polar.cz/zpravy/frydeckomistecko/frydlant-nad-ostravici/11000054488/helena-pesatova-pro-frydlant",
+      "https://cs.wikipedia.org/wiki/Helena_Pe%C5%A1atov%C3%A1?utm_source=programydovoleb.cz"
+    ]
   },
   {
     "id": "69-4",
@@ -1341,7 +1566,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/ondrej-simetka",
     "facebook": "https://www.facebook.com/senatorsimetka",
     "instagram": "senator_ondrej_simetka",
-    "web": "https://ondrejsimetka.cz/"
+    "web": "https://ondrejsimetka.cz/",
+    "media": [
+      "https://www.ceskatelevize.cz/porady/10095426857-interview-ct24/220411058041209/",
+      "https://www.irozhlas.cz/zivotni-styl/zdravi/regulace-domacich-porodu-je-nutne-vyjit-z-sede-zony-shoduji-se-lekar-a-porodni_2409052340_kvr?_ga=2.135447281.1767448195.1785317115-799172537.1785317115"
+    ]
   },
   {
     "id": "75-1",
@@ -1379,7 +1608,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/petr-kazik",
     "facebook": "https://www.facebook.com/petr.kazik.1ttttttrtttyd",
     "instagram": "kazikpetr",
-    "web": "https://www.petrkazik.cz/"
+    "web": "https://www.petrkazik.cz/",
+    "media": [
+      "https://www.idnes.cz/ostrava/zpravy/kazik-slezske-divadlo-opava-komanek-reditel.A230930_010700_ostrava-zpravy_jog",
+      "https://polar.cz/zpravy/moravskoslezsky-kraj/cely-ms-kraj/11000056020/petr-kazik"
+    ]
   },
   {
     "id": "75-4",
@@ -1394,7 +1627,10 @@
     "coalition": "Soukromníci (S)",
     "facebook": "https://www.facebook.com/profile.php?id=61572227859791",
     "instagram": "ales_polach",
-    "web": "https://polachdosenatu.cz/"
+    "web": "https://polachdosenatu.cz/",
+    "media": [
+      "https://www.facebook.com/watch/?v=1730614754950041"
+    ]
   },
   {
     "id": "75-5",
@@ -1410,7 +1646,10 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/mariam-szyja",
     "facebook": "https://www.facebook.com/mariam.szyja",
     "instagram": "mariam_szyja",
-    "web": "https://mariamszyja.cz/"
+    "web": "https://mariamszyja.cz/",
+    "media": [
+      "https://moravskoslezsky.pirati.cz/aktuality/zubarka-z-karvine-miri-do-senatu-stat-by-nemel-lidem-urcovat-jak-maji-zit-rika-mariam-szyja/"
+    ]
   },
   {
     "id": "78-1",
@@ -1448,7 +1687,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/tomas-golan-3",
     "facebook": "https://www.facebook.com/golan.tomas",
     "instagram": "tomasgolansenator",
-    "web": "https://www.tomasgolan.cz/"
+    "web": "https://www.tomasgolan.cz/",
+    "media": [
+      "https://www.irozhlas.cz/zpravy-domov/dalsi-plany-martina-kuby-a-kupky-ods-se-mela-zacit-divat-co-chteji-volici-mini_2512011939_med?_ga=2.28015418.703328116.1785320471-707705128.1785320471",
+      "https://ct24.ceskatelevize.cz/clanek/domaci/golan-a-mrackova-vildumetzova-debatovali-o-novele-o-verejnych-rozpoctech-374692"
+    ]
   },
   {
     "id": "78-4",
@@ -1463,7 +1706,11 @@
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/ivo-mitacek-1",
     "facebook": "https://www.facebook.com/ivo.mitacek/",
     "instagram": "ivo.mitacek",
-    "web": "https://www.ivomitacek.cz/"
+    "web": "https://www.ivomitacek.cz/",
+    "media": [
+      "https://www.metro.cz/kraje/zlinsky-kraj/ivo-mitacek-bude-kandidovat-do-senatu-ve-zlinskem-obvodu-s-podporou-stan.A260618_183138_metro-zlin-zpravy_air?utm_source=programydovoleb.cz",
+      "https://ct24.ceskatelevize.cz/clanek/media/mluvcim-roku-ivo-mitacek-cenu-ziskala-i-ct24-267957"
+    ]
   },
   {
     "id": "78-5",
@@ -1509,7 +1756,11 @@
     "coalition": "STAN, TOP09",
     "hlidacStatuUrl": "https://www.hlidacstatu.cz/osoba/josef-bazala",
     "facebook": "https://www.facebook.com/BazalaJosef",
-    "web": "https://www.bazaladosenatu.cz/"
+    "web": "https://www.bazaladosenatu.cz/",
+    "media": [
+      "https://www.youtube.com/watch?v=cNnTh4YQVUg",
+      "https://ct24.ceskatelevize.cz/video/starosta-stareho-mesta-josef-bazala-kdu-csl-o-kaceni-mladych-stromu-135592"
+    ]
   },
   {
     "id": "81-3",

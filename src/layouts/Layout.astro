@@ -23,40 +23,53 @@ const { title, description = "Přehled kandidátů do Senátu ČR 2026" } =
   </head>
   <body class="min-h-screen bg-white text-gray-900 font-sans flex flex-col">
     <header style="background-color: #2a2b66;">
-      <div class="max-w-5xl mx-auto px-4 py-3 flex items-center gap-3">
-        <a href={getHomepageUrl()}>
+      {/* shrink-0 on the images is what keeps the aspect ratio fixed: as plain
+          flex items they were squashed horizontally while h-12 pinned the
+          height (senat-udrzime.png is 500x124, but rendered 129x48 at a 320px
+          viewport). Below 480px — where the pair stopped fitting at h-12 — the
+          height steps down instead; flex-wrap is the fallback if they still
+          cannot share a line. */}
+      <div
+        class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center gap-x-2 gap-y-1 min-[480px]:gap-x-3"
+      >
+        <a href={getHomepageUrl()} class="shrink-0">
           <img
             src="https://milionchvilek.cz/assets/icons/header_logo.svg"
             alt="Milion chvilek pro demokracii"
-            class="h-12 w-auto"
+            class="h-8 min-[480px]:h-12 w-auto shrink-0"
           />
         </a>
-        <a href={getHomepageUrl()} class="ml-2">
-          <img src={getLogoUrl()} alt="Senát udržíme" class="h-12 w-auto" />
+        <a href={getHomepageUrl()} class="shrink-0 min-[480px]:ml-2">
+          <img
+            src={getLogoUrl()}
+            alt="Senát udržíme"
+            class="h-8 min-[480px]:h-12 w-auto shrink-0"
+          />
         </a>
       </div>
     </header>
-  </body><main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
-    <slot />
-  </main>
-  <footer
-    class="mt-12 text-center text-sm text-gray-900 pb-12"
-    style="border-top: 3px solid #fa1a5b;"
-  >
-    <div class="max-w-5xl mx-auto px-4 py-4">
-      Zadavatel / zpracovatel Milion Chvilek z. s., registrační číslo
-      1-2026-SE-001
-    </div>
-    <div class="max-w-5xl mx-auto px-4 py-4">
-      Milion Chvilek, z. s. se sídlem Husinecká 808/5, Žižkov, 130 00 Praha 3,
-      IČ: 06760538. Spolek je zapsaný ve Spolkovém rejstříku vedeném Městským
-      soudem v Praze, oddíl L, vložka 69778.
-    </div>
-    <div>
-      Transparentní volební účet pro volby do Senátu 2026: <a
-        href="https://www.csob.cz/firmy/bezne-ucty/transparentni-ucty/ucet?account=375875532"
-        target="_blank">375875532/0300</a
+    <main class="max-w-5xl mx-auto px-4 py-8 flex-1 w-full">
+      <slot />
+    </main>
+    <footer
+      class="mt-12 text-center text-sm text-gray-900 pb-12"
+      style="border-top: 3px solid #fa1a5b;"
+    >
+      <div class="max-w-5xl mx-auto px-4 py-4">
+        Zadavatel / zpracovatel Milion Chvilek z. s., registrační číslo
+        1-2026-SE-001
+      </div>
+      <div class="max-w-5xl mx-auto px-4 py-4">
+        Milion Chvilek, z. s. se sídlem Husinecká 808/5, Žižkov, 130 00 Praha 3,
+        IČ: 06760538. Spolek je zapsaný ve Spolkovém rejstříku vedeném Městským
+        soudem v Praze, oddíl L, vložka 69778.
+      </div>
+      <div>
+        Transparentní volební účet pro volby do Senátu 2026: <a
+          href="https://www.csob.cz/firmy/bezne-ucty/transparentni-ucty/ucet?account=375875532"
+          target="_blank">375875532/0300</a
       >
-    </div>
-  </footer>
+      </div>
+    </footer>
+  </body>
 </html>

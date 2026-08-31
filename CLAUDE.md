@@ -43,7 +43,7 @@ candidate data comes from a single CSV file.
 Data is served via **Astro Content Collections** (`src/content.config.ts`): `candidates` (loaded
 from `data/candidates.json` via the `file()` loader) and `districts` (`data/districts.json`).
 Pages call `getCollection()` / `getEntry()` from `astro:content`. `src/lib/data.ts` exports pure
-utilities: `districtSlug()`, `formatCzechName()`, `getPartyLogoFiles()`.
+utilities: `districtSlug()` and `formatCzechName()`.
 
 ## Build pipeline
 
@@ -59,6 +59,9 @@ The download and preprocess logic are **separate pure modules**, each unit-teste
 2. **Build** — `astro build` reads `data/candidates.json`.
 
 `data/candidates.json` is committed, so `pnpm run build` works standalone without a source CSV.
+It is listed in `.oxfmtrc.json`'s `ignorePatterns`: `preprocessCsvFile()` writes it with
+`JSON.stringify(…, null, 2)`, which expands single-element arrays (`media`) that oxfmt would
+collapse — without the ignore, every `data:prepare` would leave `pnpm fmt:check` failing.
 
 Unit tests live next to their modules (`src/lib/*.test.ts`, run with `node --test`): the download
 logic (stubbed `fetch`), the CSV tokenizer, and per-column parsing. Playwright e2e tests in `tests/`
@@ -69,21 +72,22 @@ fields may contain the `;` delimiter, newlines, and `""` escapes — the real ex
 headers and semicolons inside quoted URLs). `parseCandidatesCsv()` then maps columns **by header
 name, not position**, via the `COLUMNS` registry where **each column has its own `parse` function**.
 When the real CSV renames a column, update its `header` string there (and nothing else); unlisted
-columns (Média, Kontakt) are ignored, and missing required headers
-(`Okres`/`Příjmení`/`Jméno`) log a warning.
+columns (Kontakt) are ignored, a listed column absent from the export (`Varování`) is simply never
+applied, and missing required headers (`Okres`/`Příjmení`/`Jméno`) log a warning.
 
 Each `data/candidates.json` entry has `id` = `${districtId}-${candidateNumber}` (the number is a
 per-district running index in CSV order, **not** an official ballot number). Fields: `districtId`,
 `candidateNumber`, `name` (composed "Surname Firstname Titles"), `electoralParty` (from `Nominace`),
 `occupation`, `gender` (`"m"`/`"f"`), `supported` (bool, from `Podporujeme?`); optional `birthYear`,
 `coalition` (`Podpora`), `signedDeclaration`, `hlidacStatuUrl`, `facebook`, `instagram` (handle),
-`web`. Parsers treat `"0"` as a "none" sentinel, keep only `http(s)` URLs, and reduce social values
-to bare handles. `name` and `districtId` are composed from split CSV columns
+`web`, `media` (array, from `Média 1`/`Média 2` in column order), `showWarning` (bool, from
+`Varování`). Parsers treat `"0"` as a "none" sentinel, keep only `http(s)` URLs (unescaping
+`&amp;`), and reduce social values to bare handles. `name` and `districtId` are composed from split CSV columns
 (`Příjmení`/`Jméno`/`Tituly`, and `Okres` = "3 – Cheb").
 
 `gender` is **guessed from the name** by `guessGender()` (surname ending `-á` → female, else a
 first name ending `-a` → female, else male; best-effort). It drives Czech word endings — the
-declaration badge reads "Podepsal deklaraci" (m) vs "Podepsala deklaraci" (f).
+declaration button reads "Podepsal deklaraci" (m) vs "Podepsala deklaraci" (f).
 
 **Candidate sign-up form**: the "Zapojit se do kampaně" button — shown only when `supported` is
 true — links to a Google Form via `getCandidateFormUrl()` in `src/lib/links.ts`, pre-filling the
@@ -117,7 +121,13 @@ CLI commands (`pnpm cli <command>`):
 
 **Name formatting**: Raw CSV names are `"Surname Firstname Titles"` (e.g. `"Sedláček Jiří Ing."`). Always pass through `formatCzechName()` before display — it reformats to `"[pre-titles] Firstname Surname[, post-titles]"`.
 
-**Party logos**: SVG logos live in `public/logos/`. Use `getPartyLogoFiles(electoralParty)` to resolve logo filenames — it handles coalition names split on `+` and `·`.
+**Party display**: the nominating party is shown as plain text (`electoralParty`). Party logos were dropped — there is no `public/logos/` and no logo resolver.
+
+**Candidate card buttons**: press links render as `Média 1` / `Média 2` (numbered by position in `media`). A green `Podepsal/Podepsala deklaraci` **badge** (tinted pill, not a solid button — it states a fact rather than inviting an action) appears only when `signedDeclaration` is true and links to `public/files/MCH_VyzvaSEnat2026_03.pdf` via `getDeclarationUrl()`. `showWarning` adds a warning-triangle `<button>` between that badge and `Zapojit se do kampaně`; every triangle opens the same `<dialog id="warning-dialog">`, whose text is still a **placeholder**.
+
+**`showWarning` is demo data.** The `Varování` CSV column does not exist yet, so the flag is hand-set on a few entries in `data/candidates.json` and is **wiped by `pnpm cli data:preprocess`**. The parser is already wired, so it starts flowing through the moment the column is added to the export.
+
+**Map hover**: hovering (or focusing) one of the 27 active districts shows `#district-popover` with the district number and name. It is a sibling of the SVG wrapper, not a child — the wrapper clips with `overflow-hidden`.
 
 **Election results**: `round1Votes > 0` means results are available. `round2Votes > 0` means the candidate reached round 2. The round-2 winner is the candidate with the highest `round2Votes` in the district.
 

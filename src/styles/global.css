@@ -4,3 +4,9 @@
 @theme {
   --font-sans: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
 }
+
+/* Stop the layout reflowing below 320px — narrower than that the viewport
+   scrolls horizontally instead of the cards squashing further. */
+body {
+  min-width: 320px;
+}

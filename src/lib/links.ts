@@ -16,8 +16,13 @@ export function getDistrictUrl(slug: string): string {
   return `${base}obvody/${slug}/`;
 }
 
-export function getPartyLogoUrl(logoFile: string): string {
-  return `${base}logos/${logoFile}`;
+/** The Milion chvilek declaration candidates sign, served from public/files/. */
+export function getDeclarationUrl(): string {
+  return `${base}files/MCH_VyzvaSEnat2026_03.pdf`;
+}
+
+export function getWarningIconUrl(): string {
+  return `${base}warning-triangle.png`;
 }
 
 export function getInstagramUrl(handle: string): string {

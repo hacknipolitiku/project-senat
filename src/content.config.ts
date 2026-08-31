@@ -19,6 +19,8 @@ const candidates = defineCollection({
     facebook: z.string().optional(),
     instagram: z.string().optional(),
     web: z.string().optional(),
+    media: z.array(z.string()).optional(),
+    showWarning: z.boolean().optional(),
   }),
 });
 

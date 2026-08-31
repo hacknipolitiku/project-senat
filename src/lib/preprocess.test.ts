@@ -62,6 +62,25 @@ test("supported + declaration are truthy-only; validates URLs and handles", () =
   assert.equal(second.districtId, 6);
 });
 
+test("collects Média columns in order and unescapes &amp; in URLs", () => {
+  const [first, second] = parseCandidatesCsv(SAMPLE);
+  assert.deepEqual(first.media, ["https://media.cz/a?x=1&y=2", "https://media.cz/b"]);
+  // Both Média cells empty → the key is omitted entirely, not an empty array.
+  assert.equal(second.media, undefined);
+});
+
+test("showWarning stays undefined while the CSV has no Varování column", () => {
+  const [first] = parseCandidatesCsv(SAMPLE);
+  assert.equal(first.showWarning, undefined);
+
+  // …and is picked up as soon as the column appears.
+  const withColumn = parseCandidatesCsv(
+    [`${HEADER};Varování`, `${ROW1};ANO`, `${ROW2};`].join("\n"),
+  );
+  assert.equal(withColumn[0].showWarning, true);
+  assert.equal(withColumn[1].showWarning, undefined);
+});
+
 test("rejects non-URL Hlídač free text", () => {
   const csv = [
     HEADER,
